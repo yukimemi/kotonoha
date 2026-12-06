@@ -1887,8 +1887,7 @@ dependencies = [
 [[package]]
 name = "ort-sys"
 version = "2.0.0-rc.13"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cf211e3776eea6aec988552fa118dd746d70e1b1e5e244058d1c98015f3e5872"
+source = "git+https://github.com/pykeio/ort?rev=eed56816088613b24f8d1a5bf9ae0fd43d8d6a70#eed56816088613b24f8d1a5bf9ae0fd43d8d6a70"
 dependencies = [
  "hmac-sha256",
  "lzma-rust2",
