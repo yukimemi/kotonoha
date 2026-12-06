@@ -30,3 +30,6 @@ tracing     = { workspace = true }
 # native DLL.  `misaki-lean` uses a Rust-only G2P that's good enough
 # for an English-speaking-with-occasional-Japanese teacher scenario.
 kokoro-en = { version = "0.1.5", default-features = false, features = ["misaki-lean"] }
+# kokoro-en's borrowed inference tensors are incompatible with ort rc.14+.
+# Pin the transitive prerelease so lock maintenance cannot select that API.
+ort = { version = "=2.0.0-rc.13", default-features = false }
