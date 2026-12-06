@@ -42,5 +42,10 @@ rust-embed         = "8.13.0"
 mime_guess         = "2.0.5"
 indicatif          = "0.18.6"
 
+[patch.crates-io]
+# kokoro-en 0.1.5 cannot use ort rc.14+ (breaking session API).
+# Keep rc.13 bindings, with upstream's Cargo output-layout fix in ort-sys.
+ort-sys = { git = "https://github.com/pykeio/ort", rev = "eed56816088613b24f8d1a5bf9ae0fd43d8d6a70" }
+
 [profile.dev]
 debug = "line-tables-only"
