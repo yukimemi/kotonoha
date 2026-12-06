@@ -2850,15 +2850,17 @@ dependencies = [
 
 [[package]]
 name = "teravars"
-version = "0.2.2"
+version = "0.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2d1721aca263e9a1d8d82519ff0206eec8915bf0eb08af00a79e560275381d09"
+checksum = "213916c4db85ac3588b6e9829eae9ea15cb90256d62d1a80d10f4c169639431c"
 dependencies = [
  "dirs 6.0.0",
+ "same-file",
  "serde",
  "tera",
  "thiserror 2.0.21",
  "toml",
+ "toml_parser",
  "whoami",
 ]
 
