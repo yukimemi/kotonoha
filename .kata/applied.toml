@@ -1,5 +1,5 @@
 preset = "github.com/yukimemi/pj-presets:rust-workspace"
-applied_at = "2026-12-15T03:30:32.782298159Z"
+applied_at = "2026-12-16T03:21:27.546654668Z"
 
 [[templates]]
 source = "github.com/yukimemi/pj-base"
@@ -8,12 +8,12 @@ version = "0.18.0"
 
 [[templates]]
 source = "github.com/yukimemi/pj-rust"
-rev = "50ca981b2d86619488d9eedd7e91da82d4b4819c"
+rev = "6f494b09e03cc8c952ee445cd3ea57da33078d32"
 version = "0.8.1"
 
 [[templates]]
 source = "github.com/yukimemi/pj-rust-workspace"
-rev = "08395252fde284d830bee00f2c1440cbd632955d"
+rev = "022be66b0a7bed0bdadfc6efe5e063cc5ee8751f"
 version = "0.4.0"
 
 [files.".agents/skills/renri/SKILL.md"]
@@ -38,7 +38,7 @@ content_hash = "6516f45e93710c8a3178c88560d6467a384a8afae73b2ae27e2664ae07af2410
 content_hash = "4e2735f40c2ae61014810159a2458da2edc1646589f5f65d9f2f3d099366c9a8"
 
 [files.".github/workflows/ci.yml"]
-content_hash = "8789f269176b20852e44374e81124713b7146f3effd8d01d52045d01a1e6efdc"
+content_hash = "aaffdf1d3a866a7767b8a7c1b2e5e34482182238c69bec12ae6413a1d51e571a"
 
 [files.".github/workflows/claude-review.yml"]
 content_hash = "4a8e47aabb3cdf2a59030d5194467022f0efb53bb1819d4495752020d10be773"
@@ -50,7 +50,7 @@ content_hash = "7bb6c538ec5c2688e01b54e983232fa99f65e24ee16172c4270341345cbdac34
 content_hash = "c47add76ce8c17a0fff04bc18d2bbd8fe8c3cd03cd93fbe24a16ec4ba162aff4"
 
 [files.".github/workflows/release.yml"]
-content_hash = "39ccfbece6fc674b073aa29e3c0f3bf1639c4df366f1a42790873a8fac8aefba"
+content_hash = "af883ac47d4adeffa77abf28cd8c9b387d12a2dee8820f52bcd58ef5aa703bf3"
 
 [files.".gitignore"]
 content_hash = "4bebd1c3417c33f9d1c51f011694f6d82b098bbb1a5a102ba56e97ab01a866ef"
@@ -60,7 +60,7 @@ content_hash = "8cc3225f71bba076eaee1a4f5b26cef72348dfe37e539e94a95f3544a4cea4b6
 once_applied = true
 
 [files."AGENTS.md"]
-content_hash = "c2f73f32b7904f2a209e44d4f7272a2772821da03cea73c89f8948880131c836"
+content_hash = "14f889adb1935871db2e655c92ffad343ed4f1d912a44d9d62ca13ff436309a8"
 
 [files."CLAUDE.md"]
 content_hash = "a76b3af252969b8120128d7ce44f2b6cfdcf88c7420ee00675732f542d047529"
