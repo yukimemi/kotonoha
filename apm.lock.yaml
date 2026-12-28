@@ -1,12 +1,12 @@
 lockfile_version: '4'
-generated_at: '2026-12-28T00:08:47.288640+00:00'
+generated_at: '2026-12-28T04:10:25.552072+00:00'
 apm_version: 1.0.2
 manifest_targets: []
 dependencies:
 - repo_url: yukimemi/renri
   name: renri
   host: github.com
-  resolved_commit: e03101dc55fae16da5d9bebcf72e7ef62cbd6b66
+  resolved_commit: 18e9eb1f6d4bbbc07a3fb19bf404027d735904b7
   resolved_ref: main
   version: 0.1.17
   package_type: apm_package
@@ -22,7 +22,7 @@ dependencies:
     .agents/skills/renri/SKILL.md: sha256:b0ef8bb599b5dc116a39dc2d3712dd95c722974b91f109a26263052c8d1090d6
     .claude/skills/renri/LICENSE: sha256:4aabab7346a6be82e0e28558afe4fa02914415c65a90ff614ac58ef929d2ac72
     .claude/skills/renri/SKILL.md: sha256:b0ef8bb599b5dc116a39dc2d3712dd95c722974b91f109a26263052c8d1090d6
-  content_hash: sha256:c1d3fdbee87990f196a3f3928fe5ba8b704d6a01fc06c22e5063fe1bfb0a66a8
+  content_hash: sha256:78e747f543b52f4899fa65ca0c2b31098d3e50d053662429ad284e18a20fd466
   carried_licenses:
   - path: .agents/skills/renri/LICENSE
     source: LICENSE
